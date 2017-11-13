@@ -4,3 +4,6 @@
 
 ### HTTP Interception
 1. [Axios-redux-middleware](https://github.com/svrcekmichal/redux-axios-middleware)
+
+### State
+1. [Redux Observable](https://redux-observable.js.org/)
